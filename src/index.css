@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Sora', sans-serif;
+  --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+  --color-primary-red: #E62E2D;
+  --color-luxe-black: #000000;
+  --color-luxe-charcoal: #121212;
+  --color-luxe-grey: #a0a0a0;
+}
+
+/* Custom premium scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E62E2D;
+  border-radius: 0px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #bf0616;
+}
+
+/* Base resets & custom high-stakes visual rules */
+html {
+  scroll-behavior: smooth;
+  background-color: #000000;
+  color: #ffffff;
+}
+
+body {
+  font-family: 'Sora', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom premium input elements */
+.premium-input {
+  background-color: transparent !important;
+  border: none;
+  border-bottom: 2px solid #ffffff;
+  border-radius: 0 !important;
+  color: #ffffff;
+  padding: 8px 0;
+  transition: all 0.3s ease;
+}
+
+.premium-input:focus {
+  outline: none;
+  border-color: #E62E2D;
+  box-shadow: 0 1px 0 0 #E62E2D;
+}
+
+.premium-input::placeholder {
+  color: #707070;
+}
+
+select.premium-input {
+  background-image: none;
+}
+
+/* Success modal animation */
+@keyframes checkmark {
+  0% {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-checkmark {
+  animation: checkmark 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.2s forwards;
+  opacity: 0;
+}
+
+/* Standard custom utilities for the blackspace vibe */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
