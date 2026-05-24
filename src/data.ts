@@ -8,7 +8,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'rolls',
     price: 950,
     description: 'Torched salmon belly with truffle mayo and gold leaf. A masterpiece of texture and flavor, combining traditional techniques with opulent ingredients.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAirXGPTB4pcJvbafNJayH0_9-H8s_K1zlb84XaR-WvV_ijb_RhEZnqa7bXBURzfYNTe7-f2HzqjZDX4b3mly0qHoRTCRxU4679qBjp9r9uEndWKjMUaDBE8lqgh022PmWkmVJi_wDeLsVYWziKZd4yG76pfBylQTp18DKu6FGLJw9hMELUJh6qL-XF_GnS-R-a6tX53bI2yaVEt4a_OA828_8doLs0Puc6xD8HkSEGhLPlhp0haRYbT_LnoKoBf1a0rF8LvQW6FRQ',
+    image: 'https://images.unsplash.com/photo-1579871494447-9811cf80d66c?auto=format&fit=crop&q=80&w=800',
     isChefChoice: true,
     isPremium: true
   },
@@ -43,7 +43,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'rolls',
     price: 650,
     description: 'Golden-fried soft shell crab, loaded with avocado, fresh cucumber, and spicy masago.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCO-Lop1tOHrcpUTA7b7SGEO6jmP-yXdOy0XC7ZCFdnK3rBkd1vajYFHfvmZieVC9lzV1I9ZVZ79SeuWiG3BFmbuX5K9MCdw9vt8AnXe7ixE59EGgAZ_lOyWdLbT8XRVbHwG83H6oXaKCBThW07vqU55rQidrbM8ajjei4nOXYl7oSKehScMuXj4RoUma2AXX3M4bF6Qpmi1qc0c0LVP8qj_nX-A0WWQu1a6zWxWNCd5xcnBGJF8vT7AwKR3cEogbeCKZHEfKLtIgo'
+    image: 'https://images.unsplash.com/photo-1558228122-c3f2537f94d0?auto=format&fit=crop&q=80&w=800'
   },
   {
     id: 'roll-6',
@@ -51,7 +51,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'rolls',
     price: 780,
     description: 'Baked giant sea scallops tossed in creamy spicy master sauce, layered over a California base.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBS5e3dn9UTfubEF-XgxiIQLhrKzt4hRUEpWPzGkr2BGy79giBCcyOCIkw811skE14rqccApQ7ItTIzPACVXFxt53c0AzM_KnweQaUhcV96_t3Z500TcDRggTuXABTE3HZ5a6VCZqXs8-zfL2A7ft1Eq-CHQOQnwP8EUV3VH9mhqK8Up2WV9rsnGAWFrVi5SaeYu_YMKnq9l26p1KxtxjUWDnC1U3WPYp5rx2Zu9rNZ99UoxeA-s6L41aGowAyTsqqeIf98xlL33tw'
+    image: 'https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&q=80&w=800'
   },
 
   // --- NIGIRI & SASHIMI ---
@@ -79,7 +79,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'nigiri',
     price: 1200,
     description: 'Gold-standard buttery sea urchin roe sourced directly from the cold pristine Hokkaido coast.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuB6E7_W-4TTee63A5al4At569RxvirSKcrNKx6ygCCn2rl4E2NCNGccYcuXU1eiUI0u6RnrTHMXdRlyxIE4f2BbrpI-Uwu818D3o4whUGZlityAXnosw22PggJNor9NADBihARfJMnwCE6FmNZK4K-xZKhM3ivr-fTnuU7HnQJBNjOIrYBfQztdTbQUlk51k60JNqBzgQ-2zjAwQYyDl5j5xP83Mk4EYBFSn2U969O3ZGIcQcigPSp0JjKzEqFvWMFP8k1B9uDeMW0'
+    image: 'https://images.unsplash.com/photo-1583623025817-d180a2221dce?auto=format&fit=crop&q=80&w=800'
   },
   {
     id: 'nigiri-4',
@@ -87,7 +87,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'nigiri',
     price: 450,
     description: 'Crisp, premium quality yellowtails finished with a light touch of dynamic house ponzu sauce and chili.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuCj-HfATNJbkdHqWw-vtkQGOp8znGWBQe4qpwDld4r_tG4SJvlHXwtemytXGHx-8E5MEj-tiWcmuWs_fO8-HmgexxLVZGqpBPNF_Nfu98yfl026HhxGD2ZgDEQCpQ4ZRh_p9cySb0xn3Xas8PdY5kgUPucc5GDeKb8F1dHeiAGxWPcVYUqdIplScIhSID7oQs6XTCPuhD0huMhDjiyxfn2E56BDt7NZPJTEa2dIFG5XmjZ50qD38CcdKYVJXZDh7C_f0om0EYsHmTc'
+    image: 'https://images.unsplash.com/photo-1617196034183-421b4917c92d?auto=format&fit=crop&q=80&w=800'
   },
   {
     id: 'nigiri-5',
@@ -95,7 +95,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'nigiri',
     price: 580,
     description: 'Juicy, naturally sweet giant botan shrimp served on ice with crisp deep-fried shrimp head.',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBhHaE1in43B87TwE5NGM27CeD_pP3K8HuDf6uhTfoHsYosGvm6w8v61E9h6tc-h3Hnq74_S5bPT0wkWNDnDZ28WUeQPZSogOpU24ejYay4HWMjuJe861fWMFI3dWgSsnBfRNj_oOqbh8AaDH--JaQoDFjI7ooivC7ksSG0JZ7KYVdCKiTUUcgmi4p1vvMkmWW_yEjpr2mYTW3ZSW1VSa0VnVMgxxs1Ao-g_yRwM8jEYg0MjdJMAyMpKZIc6rcqzBGW_W164mOrxOY'
+    image: 'https://images.unsplash.com/photo-1611599537845-1c7ce0070944?auto=format&fit=crop&q=80&w=800'
   },
   {
     id: 'nigiri-6',
@@ -157,7 +157,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'desserts',
     price: 320,
     description: 'Warm ceremonial grade molten green tea cake with a rich liquid heart, balanced by cold Madagascar vanilla bean ice cream.',
-    image: 'https://images.unsplash.com/photo-1536680465769-2365207b035e?auto=format&fit=crop&q=80&w=600',
+    image: 'https://images.unsplash.com/photo-1515037893149-de7f840978e2?auto=format&fit=crop&q=80&w=600',
     isChefChoice: true
   },
   {
@@ -182,7 +182,7 @@ export const LOCATIONS: Location[] = [
       'Fri - Sun: 11:30 AM - 11:30 PM'
     ],
     phone: '+1 (604) 555-1287',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAY4PTOZE5MB287H_AlgZzqbM20mk5DI75GVTh2-uN7i8sKN9m_sShKIggMBYuVVnMV8zNQM60rMv0435k23CtJVP_HSt-pV3mx84B1Zt69u4y0FqR_Hg4JR2_nKIAKhQN-fnuP5gMgUGv6JeMkzT7a5mUvytemxoiqWP7cU7j9KtO4Z-HwMcjBHB5FBucppc9y5MgnXVl_IlpJDZUj5VAEyPQLvnQsfzd-SIEZczLDGH_r-YTtJVc7jSTnOaoTtdsul_wSYYJJX10',
+    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200',
     alt: 'A sophisticated, dark-themed high-end Japanese restaurant interior with dramatic accent lighting, wood textures, minimalist seating.'
   },
   {
@@ -196,7 +196,7 @@ export const LOCATIONS: Location[] = [
       'Closed Mondays'
     ],
     phone: '+1 (604) 555-8932',
-    image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuAKXmNmB74spWPb_Py_dLojDq7qbPBF6arDM_W1AiE1ykOXTCvvT1yVd3llX7C8XBrYlOzDOCup4RP2fQ-K-bYWPILJNeYVsWh-x31J-kU-rgm2WJSpMg6RW8AicO62kpbqCpeTvU0m6PyeXG-0W-jue3HUUfEZpC2mJDt1cnuyYqkkSdC-IAublv1_dOF4IC3C9KjOID67LKWTAJizC-gNotP48uHRCpBARYCsnwWii_xw1FbruTM3ZRpPz8xnJD2UNSXADtfLFX0',
+    image: 'https://images.unsplash.com/photo-1578474846511-04ba529f0b88?auto=format&fit=crop&q=80&w=1200',
     alt: 'An intimate sushi bar setting with dark stone countertops, warm pendant lighting overhead, and a backdrop of beautifully arranged high-end sake bottles.'
   }
 ];
